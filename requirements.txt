@@ -1,0 +1,22 @@
+# Core ML/Deep Learning
+torch==2.4.0
+torchvision==0.19.0
+kornia==0.6.12
+
+# Data processing & visualization
+numpy==1.26.4
+matplotlib==3.10.6
+Pillow==12.2.0
+opencv-python==4.11.0.86
+
+# Progress bar & utilities
+tqdm==4.67.1
+
+# Hyperparameter optimization
+optuna==4.5.0
+
+# TensorBoard for training visualization
+tensorboard==2.20.0
+
+# Physics simulation
+magpylib==5.1.1

@@ -1,0 +1,23 @@
+{
+    "batch_size": 64,
+    "lr": 9.761306253462378e-05,
+    "epochs": 23,
+    "hidden_dim": 128,
+    "self_layers": 1,
+    "cross_heads": 4,
+    "backbone": "resnet34",
+    "dropout": 0.08595390385755378,
+    "weight_decay": 1.5589530260025775e-05,
+    "label_smoothing": 0.08807711901313475,
+    "optimizer": "adamw",
+    "scheduler": "cosine",
+    "max_grad_norm": 4.941454524271728,
+    "min_visible_cells": 10,
+    "max_visible_cells": 60,
+    "cell_radius": 12,
+    "num_cells": 60,
+    "num_magnets": 8,
+    "num_orientations": 6,
+    "early_stop_patience": 2,
+    "early_stop_delta": 0.0001
+}
